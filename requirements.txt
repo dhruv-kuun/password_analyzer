@@ -1,0 +1,3 @@
+zxcvbn
+streamlit
+pytest
